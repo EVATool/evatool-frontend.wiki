@@ -15,14 +15,6 @@ Execute the following command to install angular.
 npm install -g @angular/cli
 ```
 
-## Install Angular Material (Someone please check if this step can be ommitted!)
-
-The UI uses angular materials.
-
-```
-npm install -g @angular/material@5.2.5 @angular/cdk@5.2.5
-```
-
 ## Install dependencies
 
 Install dependencies.
@@ -30,3 +22,7 @@ Install dependencies.
 ```
 npm i
 ```
+
+## Angular CLI
+
+Now you can start developing with [Angular CLI](https://cli.angular.io/)
