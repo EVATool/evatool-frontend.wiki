@@ -6,18 +6,10 @@ You need to install a few things in order to be able to develop on the frontend.
 
 First, you will have to install [Node.js](https://nodejs.org/en/download/)
 
-## Install angular cli
+## Install angular cli and dependencies
 
 Now that you habe Node.js installed, it is possible to install angular.
-Execute the following command to install angular.
-
-```
-npm install -g @angular/cli
-```
-
-## Install dependencies
-
-Install dependencies.
+Execute the following command to install angular and all project denpendencies.
 
 ```
 npm i
