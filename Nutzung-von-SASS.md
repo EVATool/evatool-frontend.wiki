@@ -49,4 +49,4 @@ The pair has decided that the best option will be SASS with using SCSS Syntax.
 
 ## Reasons for the resolution
 
-The comparison between the syntax SASS,SCSS and LESS showed that SCSS is similar to CSS syntax. The fact that the developer can choose between basic CSS and SCSS if the project use the SASS language is a positive effect.
+The comparison between the syntax SASS,SCSS and LESS showed that SCSS is similar to CSS syntax. The fact that the developer can choose between CSS and non-CSS syntax if the project use the SASS language is a positive effect.
