@@ -47,8 +47,8 @@ The linked sources have been reviewed and the syntax was compared with plain css
 
 The pair has decided that the best option will be SASS with using SCSS Syntax.
 
-Both preprocessors are popular among web designers. SASS users can easily choose their syntaxes, and the developer can decide when to move away from CSS rules. On the other hand, LESS has an advantage in functions where users can activate mixins when certain conditions occur. SASS also provides loops and cases which programmers know. Hence it is totally dependent upon the developers and the project requirement which language they prefer. Both these languages have their advantages and disadvantages. Finally, the one selected provides the best features that are developed in them.
-
 ## Reasons for the resolution
 
 The comparison between the syntax SASS,SCSS and LESS showed that SCSS is similar to CSS syntax.
+
+Both preprocessors are popular among web designers. SASS users can easily choose their syntaxes, and the developer can decide when to move away from CSS rules. On the other hand, LESS has an advantage in functions where users can activate mixins when certain conditions occur. SASS also provides loops and cases which programmers know. Hence it is totally dependent upon the developers and the project requirement which language they prefer. Both these languages have their advantages and disadvantages. Finally, the one selected provides the best features that are developed in them.
