@@ -22,13 +22,18 @@ In order to reach a global style configuration all teams must use the same style
 
 ## Additional sources for better understanding the background
 
-
+[SASS](https://sass-lang.com/)
+[LESS](http://lesscss.org/)
+[Sass(scss) vs Less](https://lightweb-media.de/tech/sass-vs-less/)
 
 ## Viable Options
 
+* LESS
+* Sass(Scss)
 
 ## Alternatives not seriously considered
 
+* plain CSS
 
 ## How is this decision evaluated?
 
