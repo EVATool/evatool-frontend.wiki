@@ -4,3 +4,5 @@
     * [Getting Started](./Getting-Started)
 * DevOps
     * [Deployment](./Deployment)
+* Testing
+    * [Testing (Rest) Services in Angular](./AngularServiceTesting)
