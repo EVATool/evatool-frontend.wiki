@@ -2,7 +2,7 @@
 * Development Model
 * Cross-Cutting Concerns
     * [Getting Started](./Getting-Started)
-    * [Highlight Search] (./HighlightSearch)
+    * [Highlight Search](./HighlightSearch)
 * DevOps
     * [Deployment](./Deployment)
 * Testing
