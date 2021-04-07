@@ -4,6 +4,11 @@ To Highlight the searched Text we are using a [pipe](https://angular.io/guide/pi
 
 ## How does the pipe works
  
+The pipe uses the transform funtion to wrap the text, matching the search pattern with a class:
+
+`<span class='highlight'>${match[0]}</span>`
+
+The class highlight is defined in the main scss file and sets the background to the color yellow.
 
 ## Example usage
 
