@@ -19,7 +19,9 @@ In this example the given div shows the GUI ID of a stakeholder object. The show
 `<div [innerHTML]="stakeholder.guiId | highlightSearch: stakeholderDataService.searchtext"></div>`
 
 In the Project the input field is defined in a component which is called: app-search-bar. The following code shows the usage of this component.
+
 `
  <app-search-bar (searchTextChanged)="highlightTextChange($event)"></app-search-bar>
 `
+
 The event searchTextChanged is fired when the text in the  inputfield has changed. The Method "highlightTextChange($event)" is defined in the component to handle the $event which represents the search pattern.
