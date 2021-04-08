@@ -28,7 +28,7 @@ The event searchTextChanged is fired when the text in the  inputfield has change
 
 ## Example Usage in a Selectbox
 
-``
+```
 <mat-select [(ngModel)]="impact.valueEntity" (selectionChange)="valueEntityChange(impact, $event)">
     <mat-select-trigger>
                 <div [innerHTML]="impact.valueEntity.name | highlightSearch: 'Feelings'"> </div>
@@ -41,4 +41,4 @@ The event searchTextChanged is fired when the text in the  inputfield has change
 
      </mat-option>
 </mat-select>
-``
+```
