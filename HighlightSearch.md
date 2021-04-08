@@ -30,12 +30,17 @@ The event searchTextChanged is fired when the text in the  inputfield has change
 
 `
 <mat-select [(ngModel)]="impact.valueEntity" (selectionChange)="valueEntityChange(impact, $event)">
+
     <mat-select-trigger>
                 <div [innerHTML]="impact.valueEntity.name | highlightSearch: 'Feelings'"> </div>
     </mat-select-trigger>
+
      <mat-option *ngFor="let val of impactDataService.valueDataService.values"
                           [value]="val" [disabled]="val.disable">
+
                 <div [innerHTML]="val.name | highlightSearch: 'Feelings'"></div> 
+
      </mat-option>
+
 </mat-select>
 `
