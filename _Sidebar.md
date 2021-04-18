@@ -7,3 +7,4 @@
     * [Deployment](./Deployment)
 * Testing
     * [Testing (Rest) Services in Angular](./AngularServiceTesting)
+* Variants
