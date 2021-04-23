@@ -1,0 +1,1 @@
+The Variants domain offers a Modal which can be used by the other domains
