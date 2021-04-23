@@ -8,4 +8,5 @@
 * Testing
     * [Testing (Rest) Services in Angular](./AngularServiceTesting)
 * [Variants](./Variants)
+    * [Variants-DTO](./Variants-DTO)
     * [Variants-Rest service](./Variants-RestService)
