@@ -12,7 +12,7 @@ loadVariants(): void
 ```
 
 ```
-Get list of all Variants and add it to the MatTableDataSource.
+Get list of all Variants and refresh MatTableDataSource.
 getVariants(): Variant[]
 ```
 
