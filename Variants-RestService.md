@@ -41,7 +41,7 @@ To execute the observable you have created and begin receiving notifications, yo
 
 Soruce: https://angular.io/guide/observables
 
-This call returns all variants by analysisiId. Now we get an result (VariantsDTO). And can work with them.
+This call returns all variants by analysisiId. Now we get an result ([VariantsDTO](./Variants-DTO)). And can work with them.
 
 ```
 this.variantRestService.getVariantsByAnalysisId(this.analysisid).subscribe((result: VariantsDTO) => 
