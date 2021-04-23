@@ -10,3 +10,4 @@
 * [Variants](./Variants)
     * [Variants-DTO](./Variants-DTO)
     * [Variants-Rest service](./Variants-RestService)
+    * [Variants-DataService](./Variants-DataService)
