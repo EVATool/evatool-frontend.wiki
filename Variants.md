@@ -12,4 +12,4 @@ this.dialog.open(VariantDialogComponent, {data: {id: 'id of a variant'}});
 ```
 If you do so the variant will be highlighted in case it is archived.
 
-An example of how to use it can be found [hier](https://github.com/EVATool/evatool-frontend/blob/main/src/app/requirement/components/requirement-table/requirements-table.component.ts) in Line 295 ff.
+An example of how to use it can be found [here](https://github.com/EVATool/evatool-frontend/blob/main/src/app/requirement/components/requirement-table/requirements-table.component.ts) in Line 295 ff.
