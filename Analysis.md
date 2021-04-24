@@ -4,6 +4,8 @@ the resulting results. The user can create a new analysis at any time and accord
 Analyses are based on templates, these templates contain different [values](https://github.com/EVATool/evatool-frontend/wiki/Values), 
 which can be defined by the user. The templates are basically also analyses, templates should be created by the user first.
 
+The information of the analysis itself can be changed at any time by clicking on the title or the description. Via the **Delete** button in the **Drop-Down-Menu** an analysis can be deleted.
+
 ## Analysis-Listing
 The different analyses are generated on the basis of a **for-loop** within a container. A single analysis is described 
 in the analysis-main-component.html.
