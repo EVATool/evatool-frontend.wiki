@@ -7,6 +7,9 @@
     * [Deployment](./Deployment)
 * Testing
     * [Testing (Rest) Services in Angular](./AngularServiceTesting)
+* [Analysis](./Analysis)
+    * [Stakeholder](./Stakeholder)
+    * [Values](./Values)
 * [Variants](./Variants)
     * [Variants-DTO](./Variants-DTO)
     * [Variants-Rest service](./Variants-RestService)
