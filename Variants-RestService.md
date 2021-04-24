@@ -2,7 +2,7 @@
 In the VariantRestService.ts the HTTPClient calls the backend mehtods of Variants. The methods return an Observable Object. 
 
 "Observables provide support for passing messages between parts of your application. They are used frequently in Angular and are a technique for event handling, asynchronous programming, and handling multiple values." 
-Soruce: https://angular.io/guide/observables
+Source: https://angular.io/guide/observables
 
 ```
 export class VariantRestService {
