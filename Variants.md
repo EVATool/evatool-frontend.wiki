@@ -29,9 +29,13 @@ An example of how to use it can be found [here](https://github.com/EVATool/evato
 
 # Structure of the Variant module
 
-The basic structur of the Variants module consists of:
+The structur of the Variants module consists of:
 
-* Services
-* Models
+* services
+* models
 * components
 
+The services deal with the data exchange with the backende. Moreover in this domain data is stored and handled only in the services.
+The models represent different object needed in the module.
+At last the components represent the user interface. There are 2 main components: the table component and the dialog component.
+The dialog component represents the whole dialog and includes twice the table component. One for archived variants and one for variants in use.
