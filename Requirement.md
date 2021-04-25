@@ -7,7 +7,7 @@ The requirement view is similar the impact view. At the top you have the require
 * Colors will show you connections between requirements and impacts even if the sliders aren't visible
 
 ## differences to the other views
-* you must forbid, that the slider can set on a value which is the oposite of his groundvalue (positive => [0,same value] || negative => [-same value,0]
+* you must forbid, that the slider can set on a value which is the oposite of his groundvalue (positive => [0,same value] || negative => [-same value,0])
 * the last added/changed requirement must be stored in a extra variable, because you must know, which requirement you copy with (ALT+M(ultipy))
 * you need an extra function to fill the visible colums array and slider
 * Method to concat the values (not the number value) from the impacts together
