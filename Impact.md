@@ -21,13 +21,13 @@ There are three kinds of services:
 How the services access each other is show here:
 
 +-------------------------------------+<br/>
-|                                     |<br/>
-|     Components                      |<br/>
-|         ↓                           |<br/>
-|    Data Service → Mapper Service    |<br/>
-|         ↓                           |<br/>
-|    Rest Service                     |<br/>
-|                                     |<br/>
+|-------------------------------------|<br/>
+|-----Components----------------------|<br/>
+|---------↓---------------------------|<br/>
+|----Data Service → Mapper Service----|<br/>
+|---------↓---------------------------|<br/>
+|----Rest Service---------------------|<br/>
+|-------------------------------------|<br/>
 +-------------------------------------+<br/>
 
 ## 
