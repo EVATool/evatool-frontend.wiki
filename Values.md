@@ -1,6 +1,6 @@
 # Values
 The values on which the EVATool is based ...
-- (Safety
+- Safety
 - Care
 - Autonomy
 - Participation
@@ -9,7 +9,7 @@ The values on which the EVATool is based ...
 - Self-Conception
 - Liability
 - Profitability
-- Opportunity)   
+- Opportunity   
 
 ... form the basis for the creation of templates and thus the creation of analyses. In addition to the values listed here, 
 the user can create further values and link them to templates. These templates can then be used to create analyses. 
