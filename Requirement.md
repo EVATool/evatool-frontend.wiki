@@ -14,48 +14,5 @@ The requirement view is similar the impact view. At the top you have the require
 * check the value if it positive (draw green) or negative (draw red)
 * check if the Variants is archived.
 
-## RequirementsDTO
-The Requirements-Class in the frontend is similar to the RequirementsDTO from the EVATool-Backend.
-````
-export class Requirements{
-  [k: string]: any;
-  rootEntityId!: any;
-  projectID = '';
-  uniqueString = '';
-  requirementDescription = '';
-  values!: Value[];
-  requirementImpactPoints!: RequirementImpactPoints[];
-  variantsTitle!: Variants[];
-}
-````
-## Requirements-Data-Service
-The Requirements-Data-Service is for the communication between the gui-components and the Requirements-Rest-Service, which sends the Requests to the backend.
-
-````
-createRequirement(idForProject: string): void
-````
-````
-deleteRequirement(requirements: Requirements): void 
-````
-Copy the parameter requirement one to one (only uniqueString and rootEntityId not)
-````
-copyRequirement(copyRequirement: Requirements): void 
-````
-````
-updateRequirements(element: Requirements): void
-````
-there are also some more methodes of the service, but there are only for testing or "helper"-methodes.
-
-## Requirements-Rest-Service
-This Service sends the Request to the backend. It only have the standard CRUD-Methodes.
-````
-  getRequirements(analysisId: string): Observable<Requirements[]> 
-
-  createRequirements(requirement: Requirements): Observable<any> 
-
-  updateRequirements(requirement: Requirements): Observable<any>
-
-  deleteRequirements(requirements: Requirements): Observable<any> 
-````
 
 
