@@ -14,5 +14,15 @@ The requirement view is similar the impact view. At the top you have the require
 * check the value if it positive (draw green) or negative (draw red)
 * check if the Variants is archived.
 
+## Folder Structure
+
+The requirement module is divided into folders. The most important folders are:
+
+- components : Components and sub-Components reside here.
+- models     : Class for representing the entities from the backend as objects.
+- services   : Rest calls and data holding is implemented here to make accessing the data from components easier.
+- requirement-main: The main ui component that orchestrates all other components. It is exposed and used by the UI-Application shell.
+
+
 
 
