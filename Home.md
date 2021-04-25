@@ -1,1 +1,2 @@
-Welcome to the evatool-frontend wiki!
+# The structure of the evatool frontend
+
