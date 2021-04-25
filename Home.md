@@ -1,4 +1,4 @@
-The evatool can be found [here](evatool.org)
+The evatool can be found [here](http://evatool.org)
 
 
 # The structure of the evatool frontend
