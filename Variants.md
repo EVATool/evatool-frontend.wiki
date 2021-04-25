@@ -27,7 +27,7 @@ In case you want to know, when the Dialog is closed you can subscribe the afterC
 
 An example of how to use it can be found [here](https://github.com/EVATool/evatool-frontend/blob/main/src/app/requirement/components/requirement-table/requirements-table.component.ts) in Line 295 ff.
 
-# Structure of the Variant module
+# Structure of the variant module
 
 The structur of the Variants module consists of:
 
