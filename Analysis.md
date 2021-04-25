@@ -1,4 +1,4 @@
-# Structure of the Analysis and Values module
+# Structure of the Analysis module
 
 The structure of the Analysis and Values-module consists of:
 
@@ -12,3 +12,6 @@ itself, analysis-main and analysis-dialog. Analysis-main takes care of the corre
 a single analysis can also be viewed. Analysis-dialog represents the dialog for creating a new analysis or a template.
 
 The components "value-template" and "value-template-table" provide the correct table display of the values in the analysis dialog.
+
+The modules "stakeholder-main" and "stakeholder-table" ensure the correct display of the actual stakeholder table.
+In addition, there are various components to correctly display the different filters for the stakeholder table.
