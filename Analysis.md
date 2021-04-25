@@ -1,5 +1,7 @@
 # Structure of the Analysis module
 
+In addition to the actual analysis, the Analysis module also consists of the values and the stakeholders. However, the stakeholders are not located in the same project folder.
+
 The structure of the Analysis-module consists of:
 
 - services
