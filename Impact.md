@@ -22,11 +22,4 @@ How the services access each other is show here:
 
 ![Service Access](assets/service_access.png)
 
-## 
-
-
-
-## 
-
-
 
