@@ -9,7 +9,6 @@
     * [Testing (Rest) Services in Angular](./AngularServiceTesting)
 * [Analysis](./Analysis)
     * [Stakeholder](./Stakeholder)
-    * [Values](./Values)
 * [Requirement](./Requirement)
 * [Variants](./Variants)
 * [Impact](./Impact)
