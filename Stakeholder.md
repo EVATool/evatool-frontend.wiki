@@ -1,4 +1,4 @@
-# Structure of the Analysis and Values module
+# Structure of the Stakeholder module
 
 The structure of the Stakeholder-module consists of:
 
