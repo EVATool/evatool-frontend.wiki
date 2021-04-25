@@ -20,7 +20,7 @@ There are three kinds of services:
 
 How the services access each other is show here:
 
-![Service Access](assets/Service Access.png)
+![Service Access](assets/service_access.png)
 
 ## 
 
