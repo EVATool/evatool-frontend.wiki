@@ -14,7 +14,7 @@ The requirement view is similar the impact view. At the top you have the require
 * check the value if it positive (draw green) or negative (draw red)
 * check if the Variants is archived.
 
-## Folder Structure
+## folder Structure
 
 The requirement module is divided into folders. The most important folders are:
 
