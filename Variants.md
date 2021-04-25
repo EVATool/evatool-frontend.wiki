@@ -20,8 +20,7 @@ In case you want to know, when the Dialog is closed you can subscribe the afterC
 
  const dialogref = this.dialog.open(VariantDialogComponent, {data: {id: 'id of a variant'}});
  dialogref.afterClosed().subscribe(() => {
-      this.variantsRestService.getVariants(this.analysisId).subscribe((result: any) => {
-      
+      // What to do after the Dialog has been closed
     });
 ```
 
