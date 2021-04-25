@@ -10,7 +10,7 @@
 * [Analysis](./Analysis)
     * [Stakeholder](./Stakeholder)
     * [Values](./Values)
-* [Requirment](./Requirement)
+* [Requirement](./Requirement)
 * [Variants](./Variants)
     * [Variants-DTO](./Variants-DTO)
     * [Variants-Rest service](./Variants-RestService)
